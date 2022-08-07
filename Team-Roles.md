@@ -3,7 +3,7 @@
 The objective is to have everyone touch every part of the game but we need to learn at our pace. Learning is easier when we experiment, that's why I want to divide the team in roles depending on the game component. Doing so will allow me to focus the material to teach to the specific tasks of the role and allow you to experiment right away. Once you learn and are comfortable, you will become the expert and teach the next person that will take over the role.  
 
 # Video Game developer roles
-
+<roles>
 ## :heavy_check_mark: Lead programmer
 
 The lead programmer will assign work and develop schedules for the rest of the programming team. They are well-versed in code, but spend a lot of their time in a supervisory and management role. They meet with all roles to discuss issues and find solutions during the development process.
@@ -31,8 +31,7 @@ Network programmers write the code that enables gamers to play online, across th
 ## :x: Artificial intelligence programmers 
 
 They will create the reactions for computer-controlled opponents and allies based on a player’s actions. AI enables the computer characters to respond realistically, and strategically to the player. Some video game design will require more advanced AI than others.
-
-***
+</roles>
 
 # Team distribution
 
