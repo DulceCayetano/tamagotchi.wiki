@@ -4,7 +4,7 @@ The objective is to have everyone touch every part of the game but we need to le
 
 # Video Game developer roles
 
-## Lead programmer 
+## :heavy_check_mark:Lead programmer
 
 The lead programmer will assign work and develop schedules for the rest of the programming team. They are well-versed in code, but spend a lot of their time in a supervisory and management role. They meet with all roles to discuss issues and find solutions during the development process.
 
