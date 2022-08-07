@@ -35,8 +35,10 @@ They will create the reactions for computer-controlled opponents and allies base
 ***
 
 # Team distribution
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+
+| Role                     | Name        |
+| ------------------------ | ----------- |
+| Lead programmer          |             |
+| Graphics programmer      |             |
+| Physics programmer       |             |
+| User interface programmer|             |
