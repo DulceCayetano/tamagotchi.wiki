@@ -4,7 +4,9 @@ The objective is to have everyone touch every part of the game but we need to le
 
 # Video Game developer roles
 
-<roles>
+<details>
+
+<summary>Roles</summary>
 
 ## :heavy_check_mark: Lead programmer
 
@@ -34,7 +36,7 @@ Network programmers write the code that enables gamers to play online, across th
 
 They will create the reactions for computer-controlled opponents and allies based on a player’s actions. AI enables the computer characters to respond realistically, and strategically to the player. Some video game design will require more advanced AI than others.
 
-</roles>
+</details>
 
 # Team distribution
 
