@@ -8,26 +8,26 @@ The objective is to have everyone touch every part of the game but we need to le
 
 The lead programmer will assign work and develop schedules for the rest of the programming team. They are well-versed in code, but spend a lot of their time in a supervisory and management role. They meet with all roles to discuss issues and find solutions during the development process.
 
-## Graphics programmer 
+## :heavy_check_mark: Graphics programmer 
 
 Graphics programmers create the tools that allow the artwork of a game to come alive. They use math knowledge to implement complex algorithms and produce 2D and 3D graphics. These video game developers work closely with artists to figure out how to incorporate the artwork into a game.
 
-## Physics programmer 
+## :heavy_check_mark: Physics programmer 
 
 Physics programmers set up the laws that a game should follow or ignore. This could be gravity, environments, weather, and more. They use coding to create the rules of the game, guided by the designers and their vision for the overall game. They determine how the different objects of a game will interact, they code in the explosions, splashes, and collisions involved in video games design as well.
 
-## User interface programmer 
+## :heavy_check_mark: User interface programmer 
 
 The user interface programmers create graphical menus for the game. These can vary from simple to complex. They also build the heads-up display, which is vital for players. They usually work with designers and artists to make sure the systems are straightforward, and align well with the game design.
 
-## Tools programmer
+## :x: Tools programmer
 
 The tools programmer writes code to automate tasks, making the overall development easier. They write code that simplifies the process of creating new levels, or importing artwork into the game. Their job usually depends on what the specific game will require.
 
-## Network programmer 
+## :x: Network programmer 
 
 Network programmers write the code that enables gamers to play online, across the world. They develop security measures that prevent cheating, and make it possible for players all around the world to compete against each other.
 
-## Artificial intelligence programmers 
+## :x: Artificial intelligence programmers 
 
 They will create the reactions for computer-controlled opponents and allies based on a player’s actions. AI enables the computer characters to respond realistically, and strategically to the player. Some video game design will require more advanced AI than others.
