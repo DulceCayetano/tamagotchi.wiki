@@ -24,7 +24,7 @@ At the end of the programming classes the person with the highest score wins the
 * (20min) Programming [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) - Addition & Substraction   
 
 ### For next week
-* Write ideas for tamagotchi game, based on [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) 
+* Write ideas for tamagotchi game, based on [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing). Write it in your assigned document [here](https://drive.google.com/drive/folders/1Z_PCL-Hl-WOLLd6ajVe3q_eCnBJbnxaC?usp=sharing) 
 
 ## Session Three (Monday 2022-08-15 @8:30PM)
 * (15min) Last session recap - Operators (Addition & Substraction) + Gamification
