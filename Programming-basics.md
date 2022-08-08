@@ -15,7 +15,7 @@ At the end of the programming classes the person with the highest score wins the
 * Web introduction: [Web development](https://drive.google.com/file/d/1OV7psJV_qZYS6Qwq6Wz5Bt5UiSdv-8Dh/view?usp=sharing)
 * Javascript introduction (basics of programming): [Javascript Tutorial](https://www.tutorialspoint.com/javascript/javascript_variables.htm): Section Variable - Data types
 
-## Session Two
+## Session Two ( Sunday 2022-08-07 @8:30PM)
 * (15min) Last session recap - Data types
 * (20min) Team decision: [Video Game Development Team Roles](https://github.com/DulceCayetano/tamagotchi/wiki/Team-Roles#why-roles) 
 * (10min) Break
@@ -23,10 +23,10 @@ At the end of the programming classes the person with the highest score wins the
 * (05min) Break
 * (20min) Programming [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) - Addition & Substraction   
 
-### For next week
+### For next week (Monday 2022-08-15 @8:30PM)
 * Write ideas for tamagotchi game, based on [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) 
 
-## Session Three
+## Session Three 
 * (15min) Last session recap - Operators (Addition & Substraction) + Gamification
 * (30min) Review of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) ideas
 * (10min) Break
