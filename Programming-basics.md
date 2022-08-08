@@ -1,5 +1,21 @@
 # Programming basics
 
-### Useful links
-* [Javascript Tutorial](https://www.tutorialspoint.com/javascript/javascript_variables.htm): To start at variables till the end
-* [First Class of web development](https://drive.google.com/file/d/1OV7psJV_qZYS6Qwq6Wz5Bt5UiSdv-8Dh/view?usp=sharing)
+## Session One
+
+* Web introduction: [Web development](https://drive.google.com/file/d/1OV7psJV_qZYS6Qwq6Wz5Bt5UiSdv-8Dh/view?usp=sharing)
+* Javascript introduction (basics of programming): [Javascript Tutorial](https://www.tutorialspoint.com/javascript/javascript_variables.htm): Section Variable - Data types
+
+## Session Two
+* (15min) Last session recap - Data types
+* (20min) Team decision: [Video Game Development Team Roles](https://github.com/DulceCayetano/tamagotchi/wiki/Team-Roles#why-roles) 
+* (10min) Break
+* (30min) Basics of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing)
+* (05min) Break
+* (20min) Programming [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) - Addition & Substraction   
+
+### For next week
+
+* Write ideas for tamagotchi game, based on [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) 
+
+
+
