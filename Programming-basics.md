@@ -29,8 +29,10 @@ At the end of the programming classes the person with the highest score wins the
 ## Session Three (Monday 2022-08-15 @8:30PM)
 * (15min) Last session recap - Operators (Addition & Substraction) + Gamification
 * (20min) Review of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) ideas
-* (15min) Making our own with the [Octalysis tool](https://yukaichou.com/octalysis-tool/)
 * (10min) Break
 * (20min) [Brainstorm 2](https://github.com/DulceCayetano/tamagotchi/wiki/Brainstorm-part-2)
+* (15min) Tamagotchi's core drives using the [Octalysis tool](https://yukaichou.com/octalysis-tool/)
+* (05min) Break
+* (20min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 2: Multiplication, division, modulus, increment, decrement 
 
 
