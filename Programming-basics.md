@@ -17,7 +17,7 @@
 * Write ideas for tamagotchi game, based on [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) 
 
 ## Session Three
-* (15min) Last session recap - Operators (Addition & Substraction) 
+* (15min) Last session recap - Operators (Addition & Substraction) + Gamification
 * (30min) Review of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) ideas
 * (10min) Break
 * (20min) [Brainstorm 2](https://github.com/DulceCayetano/tamagotchi/wiki/Brainstorm-part-2)
