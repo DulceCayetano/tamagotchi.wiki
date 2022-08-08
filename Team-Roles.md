@@ -40,9 +40,9 @@ They will create the reactions for computer-controlled opponents and allies base
 
 # Team distribution
 
-| Role                     | Names        |
-| ------------------------ | ------------ |
-| Lead programmer          |              |
-| Graphics programmer      |              |
-| Physics programmer       |              |
-| User interface programmer|              |
+| Role                     | Names          |
+| ------------------------ | -------------- |
+| Lead programmer          |  Dulce         |
+| Graphics programmer      |  Gaby          |
+| Physics programmer       |  Mimi & Andres |
+| User interface programmer|  Stan          |
