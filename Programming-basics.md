@@ -1,4 +1,14 @@
 # Programming basics
+<details>
+<summary>Points system</summary>
+
+At the end of the programming classes the person with the highest score wins the game of their choice worth maximum 50$ (taxes included) 
+ 
+### How to get points
+1. Session recap questions (1 to 5 points depending on the question)
+2. Homework (3 points)
+
+</details>
 
 ## Session One
 
