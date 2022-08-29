@@ -14,9 +14,9 @@ At the end of the programming classes the person with the highest score wins the
 * (15min) Last session recap - Operators (Multiplication (*), division(/), remainder/modulus (%), increment(++), decrement(--), operator abbreviations)
 * (20min) Review of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) ideas
 * (10min) Break
+* (15min) Tamagotchi's core drives using the [Octalysis tool](https://yukaichou.com/octalysis-tool/)
 * (30min) [Brainstorm 2](https://github.com/DulceCayetano/tamagotchi/wiki/Brainstorm-part-2)
 * (05min) Break
-* (15min) Tamagotchi's core drives using the [Octalysis tool](https://yukaichou.com/octalysis-tool/)
 * (30min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 3: Comparison operators, logical operators, conditional operators
 
 ## Session Three (Monday 2022-08-21 @8:30PM)
