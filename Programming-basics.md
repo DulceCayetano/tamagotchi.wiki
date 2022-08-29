@@ -17,7 +17,7 @@ At the end of the programming classes the person with the highest score wins the
 * (30min) [Brainstorm 2](https://github.com/DulceCayetano/tamagotchi/wiki/Brainstorm-part-2)
 * (05min) Break
 * (15min) Tamagotchi's core drives using the [Octalysis tool](https://yukaichou.com/octalysis-tool/)
-* (20min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 3: Comparison operators, logical operators, conditional operators
+* (30min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 3: Comparison operators, logical operators, conditional operators
 
 ## Session Three (Monday 2022-08-21 @8:30PM)
 * (15min) Last session recap - Operators (Addition & Substraction) + Gamification
