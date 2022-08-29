@@ -9,6 +9,7 @@ At the end of the programming classes the person with the highest score wins the
 2. Homework (3 points)
 
 </details>
+
 ## Session Four (Monday 2022-08-29 @8:00PM)
 
 ## Session Three (Monday 2022-08-21 @8:30PM)
