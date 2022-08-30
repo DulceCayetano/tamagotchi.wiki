@@ -12,8 +12,9 @@ At the end of the programming classes the person with the highest score wins the
 
 ## Session Five (Monday 2022-09-04 @8:30PM)
 * (15min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 3: Comparison operators, logical operators, conditional operators
-* (30min) Discuss art **2D vs 3D** --> Andres
+* (30min) Discuss art **2D vs 3D** --> **Andres**
 * (10min) Open the subject on the type of art (research) and prepare for next week
+* (30min?) Learning how to learn --> **Mimi**
 
 ## Session Four (Monday 2022-08-29 @8:00PM)
 * (15min) Last session recap - Operators (Multiplication (*), division(/), remainder/modulus (%), increment(++), decrement(--), operator abbreviations)
