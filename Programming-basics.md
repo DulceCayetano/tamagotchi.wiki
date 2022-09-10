@@ -10,7 +10,7 @@ At the end of the programming classes the person with the highest score wins the
 
 </details>
 
-## Session Five (Monday 2022-09-04 @8:30PM)
+## Session Five (Monday 2022-09-10 @8:30PM)
 * (15min) [Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) part 3: Comparison operators, logical operators, conditional operators
 * (30min) Discuss art **2D vs 3D** --> **Andres**
 * (10min) Open the subject on the type of art (research) and prepare for next week
