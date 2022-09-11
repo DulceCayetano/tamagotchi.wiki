@@ -16,6 +16,9 @@ At the end of the programming classes the person with the highest score wins the
 * (30min) Discuss art **2D vs 3D** --> **Andres**
 * (10min) Open the subject on the type of art (research) and prepare for next week
 
+### For next week
+* (WRITE HERE)
+
 ## Session Four (Monday 2022-08-29 @8:00PM)
 * (15min) Last session recap - Operators (Multiplication (*), division(/), remainder/modulus (%), increment(++), decrement(--), operator abbreviations)
 * (20min) Review of [Gamification](https://docs.google.com/document/d/17ogoEjxtaZekvdoPyTXjnQmk_tVo7TZwprJM1WPAfxQ/edit?usp=sharing) ideas
