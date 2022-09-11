@@ -22,7 +22,7 @@ At the end of the programming classes the person with the highest score wins the
 - Low poly
 - realistic
 
-1)tell us which art style would be the most suited for our game
+1)tell us which art style would be the most suited for our game.
 2)show pictures with the examples of the games you're going to show us.
 
 ## Session Four (Monday 2022-08-29 @8:00PM)
