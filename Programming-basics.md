@@ -16,8 +16,8 @@ At the end of the programming classes the person with the highest score wins the
 * (30min) Discuss [GAME ART](https://docs.google.com/presentation/d/1UQUL9KjMazZi5kPnE8xxWEwuFVikceB2/edit?usp=sharing&ouid=109571912065694684377&rtpof=true&sd=true) --> **Andres**
 * (10min) Open the subject on the type of art (research) and prepare for next week
 
-### For next week
-* (WRITE HERE)
+### HOMEWORK For next week
+* After learning the different type of art styles presented by the one and only Andresito (Comic/Manga, Low poly, realistic) tell us which art style would be the most suited for our game; also, show pictures with the examples of the games you're going to show us.
 
 ## Session Four (Monday 2022-08-29 @8:00PM)
 * (15min) Last session recap - Operators (Multiplication (*), division(/), remainder/modulus (%), increment(++), decrement(--), operator abbreviations)
