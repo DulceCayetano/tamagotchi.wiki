@@ -1,7 +1,5 @@
-### Gameplay description
+### Gameplay description **--- Mimi**
 * Objectives: The goals or targets that the player aims to achieve within the game.
-1. 
-
 
 * Rules: The guidelines that define how the game is played, including mechanics such as movement, interactions, and winning conditions.
 
