@@ -7,5 +7,5 @@
   * Mimi
 * Engine decision
   * Dudu
-* Game 'studio' name
+* Game 'Studio' Name
   * 2 suggestions per person
