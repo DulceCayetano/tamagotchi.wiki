@@ -1,8 +1,7 @@
 ### Basic interactive design --- **TBD**
-* Mimi
-* Stan
 
 ### Interface (UI and controls) --- **TBD.**
+
 
 ### Platform support
 * Desktop/mobile
