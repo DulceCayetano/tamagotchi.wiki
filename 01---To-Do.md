@@ -7,14 +7,4 @@
   * Mimi
 * Engine decision
   * Dudu
-* Game 'Studio' Name - 2 suggestions per person
-  * Stan
-    - EcksDee Productions
-    - Deez Studios
-  * Andres 
-    - Pandacraft Studios
-    - Craft Labs
-  * Mimi
-    - Wholesome Games
-    - Otterwise Games
-    - Bonus: A-hee-hee Studios
+* Game 'Studio' Name: Silly Kito Studios
