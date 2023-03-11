@@ -7,5 +7,11 @@
   * Mimi
 * Engine decision
   * Dudu
-* Game 'Studio' Name
-  * 2 suggestions per person
+* Game 'Studio' Name - 2 suggestions per person
+  * Andres 
+    - Pandacraft Studios
+    - Craft Labs
+  * Mimi
+    - Wholesome Games
+    - Otterwise Games
+    - Bonus: A-hee-hee Studios
