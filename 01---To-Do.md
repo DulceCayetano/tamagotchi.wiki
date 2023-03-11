@@ -8,3 +8,6 @@
 * Engine decision
   * Dudu
 * Game 'Studio' Name: Silly Kito Studios
+
+## Deadline: March 25th 2023 
+* Do courses https://godottutorials.com/courses
