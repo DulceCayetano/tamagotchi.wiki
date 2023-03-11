@@ -1,5 +1,11 @@
 ### Basic interactive design --- **TBD**
 
+* point & click for desktop movement, press for mobile phones. double tap for running
+* buttons will be large enough for a thumb to press, and on desktop it is much easier
+* mouse cursor would be a finger, cartoon style to fit the theme
+* so far, just point and click should be enough.
+* puzzles would require dragging and dropping, swiping and pressing. Maybe include more complex shape puzzles like circles (e.g
+
 ### Interface (UI and controls) --- **TBD.**
 
 
