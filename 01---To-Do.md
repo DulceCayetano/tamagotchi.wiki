@@ -8,6 +8,9 @@
 * Engine decision
   * Dudu
 * Game 'Studio' Name - 2 suggestions per person
+  * Stan
+    - EcksDee Productions
+    - Deez Studios
   * Andres 
     - Pandacraft Studios
     - Craft Labs
